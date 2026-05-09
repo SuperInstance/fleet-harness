@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "fleet-harness"
+version = "0.1.0"
+description = "CI backbone for the SuperInstance fleet ecosystem"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [{name = "Casey Digennaro"}]
+
+[project.scripts]
+fleet-harness = "fleet_harness.runner:main"
